@@ -15,8 +15,5 @@ RUN mkdir -p data public/uploads
 # 暴露端口
 EXPOSE 3000
 
-# 数据持久化挂载点
-VOLUME ["/app/data", "/app/public/uploads"]
-
 # 启动命令
 CMD ["node", "server.js"]

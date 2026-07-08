@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  menu-app:
+    build: .
+    container_name: menu-app
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/public/uploads
+    environment:
+      - PORT=3000
+    restart: unless-stopped
